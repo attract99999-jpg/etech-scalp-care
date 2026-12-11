@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ETECH 수소 두피 케어 — 상세페이지 시안(가안)</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../img/favicon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--ink:#14232f;--sub:#5b6b78;--teal:#0e9488;--mint:#7ee8da;--mist:#e8f6f4;--cream:#faf8f4;--line:#dfe6ea}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#e9edf0;font-family:Pretendard,"Malgun Gothic",sans-serif;color:var(--ink);word-break:keep-all;line-height:1.55}
+.dp{width:860px;max-width:100%;margin:0 auto;background:#fff;overflow:hidden}
+img{display:block;width:100%}
+.note{background:var(--ink);color:#cfe9e5;font-size:15px;text-align:center;padding:12px}
+.note b{color:#fff}
+.sec{padding:110px 60px;text-align:center;position:relative}
+.no{display:inline-block;font-size:17px;font-weight:800;letter-spacing:.2em;color:var(--teal);margin-bottom:18px}
+h2{font-size:52px;line-height:1.3;letter-spacing:-.03em;font-weight:800}
+h2 em{font-style:normal;color:var(--teal)}
+.lead{font-size:24px;color:var(--sub);margin-top:22px;line-height:1.6}
+.ph{position:relative;border-radius:28px;overflow:hidden;margin-top:56px}
+.ph .ex{position:absolute;right:16px;bottom:16px;background:rgba(20,35,47,.72);color:#fff;font-size:14px;padding:6px 12px;border-radius:99px}
+.slot{border:3px dashed #9fcfc8;border-radius:28px;background:#f6fbfa;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--teal);font-weight:800;font-size:26px;gap:8px}
+.slot small{font-size:18px;font-weight:600;color:var(--sub)}
+/* intro */
+.intro{position:relative;color:#fff;text-align:center}
+.intro img{height:1180px;object-fit:cover}
+.intro::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,40,.78) 0%,rgba(10,30,40,.15) 42%,rgba(10,30,40,.1) 62%,rgba(10,30,40,.85) 100%)}
+.intro .t{position:absolute;left:0;right:0;top:110px;z-index:2}
+.intro .eb{font-size:18px;letter-spacing:.24em;font-weight:800;color:var(--mint)}
+.intro h1{font-size:70px;line-height:1.22;letter-spacing:-.03em;margin-top:22px;font-weight:800}
+.intro h1 em{font-style:normal;color:var(--mint)}
+.intro .b{position:absolute;left:0;right:0;bottom:70px;z-index:2;font-size:26px;color:#e3f3f1}
+.intro .b b{color:#fff}
+.intro .ex{position:absolute;right:20px;top:20px;z-index:3;background:rgba(0,0,0,.5);font-size:14px;padding:6px 12px;border-radius:99px}
+.pills{display:flex;justify-content:center;gap:14px;margin-top:26px}
+.pills span{border:2px solid rgba(255,255,255,.75);border-radius:99px;padding:10px 24px;font-size:22px;font-weight:700}
+/* worry */
+.checks{margin:56px auto 0;display:grid;gap:18px;text-align:left;max-width:640px}
+.ck{display:flex;align-items:center;gap:20px;background:#fff;border:2px solid var(--line);border-radius:20px;padding:24px 28px;font-size:26px;font-weight:700}
+.ck i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--teal);color:#fff;font-style:normal;display:flex;align-items:center;justify-content:center;font-size:24px}
+.bg-mist{background:var(--mist)}.bg-cream{background:var(--cream)}.bg-ink{background:var(--ink);color:#fff}
+.bg-ink h2{color:#fff}.bg-ink .lead{color:#b9cbd6}
+/* scene */
+.time{display:flex;justify-content:center;align-items:center;gap:18px;margin-top:50px}
+.time div{background:#fff;border-radius:22px;padding:24px 26px;min-width:190px;box-shadow:0 10px 26px rgba(20,35,47,.08)}
+.time b{display:block;font-size:20px;color:var(--sub);font-weight:600}
+.time strong{font-size:38px}
+.time .on{background:var(--teal);color:#fff}.time .on b{color:#d4f5f0}
+.time span.ar{font-size:34px;color:var(--teal);font-weight:800}
+/* principle */
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.three .slot{height:250px;font-size:22px}
+/* steps */
+.step{display:grid;grid-template-columns:330px 1fr;gap:36px;align-items:center;text-align:left;margin-top:44px}
+.step .ph{margin-top:0;border-radius:24px}
+.step .k{font-size:19px;font-weight:800;color:var(--teal);letter-spacing:.12em}
+.step h3{font-size:36px;line-height:1.3;margin:8px 0 12px}
+.step p{font-size:22px;color:var(--sub)}
+.tip{margin-top:52px;background:var(--ink);color:#fff;border-radius:99px;padding:20px 30px;font-size:21px;display:inline-block}
+/* reviews */
+.rv{display:grid;gap:20px;margin-top:56px}
+.rv .slot{height:190px;flex-direction:row;justify-content:flex-start;gap:26px;padding:0 36px;text-align:left}
+.rv .slot .av{width:110px;height:110px;border-radius:18px;background:#dcefec;flex:none;display:flex;align-items:center;justify-content:center;font-size:16px;color:var(--teal)}
+.rv .slot div div{font-size:18px;font-weight:600;color:var(--sub);margin-top:6px}
+.ad{margin-top:18px;font-size:18px;color:var(--sub)}
+/* trust */
+.trust{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:56px;text-align:left}
+.tr{background:rgba(255,255,255,.06);border:1.5px solid rgba(126,232,218,.4);border-radius:22px;padding:32px 30px}
+.tr b{display:block;font-size:28px;color:#fff;margin-bottom:8px}
+.tr span{font-size:20px;color:#b9cbd6}
+.tr .ic{font-size:34px;margin-bottom:14px}
+/* gift */
+.gift .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+.gift .grid .slot{height:300px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:40px}
+.chips span{background:#fff;border:2px solid var(--line);border-radius:99px;padding:12px 24px;font-size:21px;font-weight:700}
+/* info */
+.info{text-align:left;padding:80px 60px}
+.info h3{font-size:30px;margin-bottom:20px}
+.info table{width:100%;border-collapse:collapse;font-size:19px}
+.info th{width:200px;background:#f2f5f7;text-align:left;padding:16px 18px;border-top:1px solid var(--line);font-weight:700}
+.info td{padding:16px 18px;border-top:1px solid var(--line);color:var(--sub)}
+.info tr:last-child th,.info tr:last-child td{border-bottom:1px solid var(--line)}
+.end{position:relative;color:#fff;text-align:center}
+.end img{height:760px;object-fit:cover;object-position:50% 25%}
+.end::after{content:"";position:absolute;inset:0;background:rgba(10,30,40,.62)}
+.end .t{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.end h2{color:#fff;font-size:58px}
+.end p{font-size:24px;margin-top:18px;color:#d7ece9}
+.end .logo{margin-top:40px;font-size:30px;font-weight:800;letter-spacing:.08em}.end .logo span{color:var(--mint)}
+.foot{background:var(--ink);color:#9fb0bd;font-size:16px;padding:34px 60px;text-align:center;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="dp">
+<div class="note"><b>지원용 상세페이지 시안(가안)</b> · ㈜이테크 공식 아님 · 사진은 무료 소스 예시 · 제품 정보는 입사 후 확정</div>
+
+<!-- 1. 인트로 -->
+<div class="intro">
+  <img src="img/d_hero.jpg" alt="">
+  <div class="ex">예시 이미지</div>
+  <div class="t">
+    <div class="eb">HYDROGEN SCALP CARE</div>
+    <h1>샤워하는 3분이<br><em>두피 케어 시간</em>이<br>됩니다</h1>
+    <div class="pills"><span>국내 개발·생산</span><span>수소 기술 기반</span></div>
+  </div>
+  <div class="b">따로 시간 내지 않아도, <b>매일 샤워 속 3분</b>을 두피에게</div>
+</div>
+
+<!-- 2. 고민 -->
+<div class="sec bg-cream">
+  <div class="no">01 · 이런 분께</div>
+  <h2>혹시 <em>이런 고민</em>,<br>있지 않으세요?</h2>
+  <div class="checks">
+    <div class="ck"><i>✓</i>하루 종일 머리를 묶고 지내요</div>
+    <div class="ck"><i>✓</i>저녁이면 두피가 답답하게 느껴져요</div>
+    <div class="ck"><i>✓</i>헤드스파는 비싸서 가끔만 가요</div>
+    <div class="ck"><i>✓</i>손으로 하면 손톱이 닿고 금방 지쳐요</div>
+  </div>
+  <div class="ph"><img src="img/d_worry.jpg" alt=""><div class="ex">예시 이미지</div></div>
+</div>
+
+<!-- 3. 장면 -->
+<div class="sec bg-mist">
+  <div class="no">02 · 장면</div>
+  <h2>새로 시간을 내지 않아요.<br><em>원래 하던 샤워 속 3분</em></h2>
+  <p class="lead">샴푸 거품을 올린 그 자리에서 기기를 대고 3분.<br>루틴은 그대로, 두피만 하나 더 챙깁니다.</p>
+  <div class="time">
+    <div><b>샴푸</b><strong>1분</strong></div><span class="ar">+</span>
+    <div class="on"><b>두피 케어</b><strong>3분</strong></div><span class="ar">+</span>
+    <div><b>헹굼</b><strong>1분</strong></div>
+  </div>
+  <div class="ph"><img src="img/d_shower.jpg" alt=""><div class="ex">예시 이미지</div></div>
+</div>
+
+<!-- 4. 원리 -->
+<div class="sec">
+  <div class="no">03 · 원리</div>
+  <h2>이테크가 직접 개발한<br><em>수소 기술</em>을 두피 케어에</h2>
+  <p class="lead">어떻게 작동하는지 어려운 말 없이,<br>그림 세 장으로 보여 드립니다.</p>
+  <div class="three">
+    <div class="slot">① 그림 자리<small>기기 구조</small></div>
+    <div class="slot">② 그림 자리<small>작동 방식</small></div>
+    <div class="slot">③ 그림 자리<small>두피에 닿는 장면</small></div>
+  </div>
+  <p class="ad">※ 원리 설명은 제품 자료·인증 범위를 받아 확정합니다 (효능 표현은 쓰지 않음)</p>
+</div>
+
+<!-- 5. 사용법 -->
+<div class="sec bg-cream">
+  <div class="no">04 · 사용법</div>
+  <h2>헤어라인 → 정수리 → 목선<br><em>3단계, 3분이면 충분</em></h2>
+  <div class="step"><div class="ph"><img src="img/d_s1.jpg" alt=""><div class="ex">예시</div></div><div><div class="k">STEP 1 · 1분</div><h3>헤어라인에서<br>정수리 쪽으로</h3><p>이마 라인에 대고 아래에서 위로,<br>천천히 올려 주세요.</p></div></div>
+  <div class="step"><div class="ph"><img src="img/d_s2.jpg" alt=""><div class="ex">예시</div></div><div><div class="k">STEP 2 · 1분</div><h3>정수리는<br>둥글게 꾹꾹</h3><p>가르마를 따라 둥글게.<br>가장 시원한 순간이에요.</p></div></div>
+  <div class="step"><div class="ph"><img src="img/d_s3.jpg" alt=""><div class="ex">예시</div></div><div><div class="k">STEP 3 · 1분</div><h3>귀 뒤 · 목선까지,<br>말릴 땐 두피 먼저</h3><p>귀 주변과 목선까지 내려오면 끝.<br>드라이는 두피부터 말려 주세요.</p></div></div>
+  <div class="tip">💡 사용감은 개인마다 다를 수 있어요. 처음엔 가볍게 시작하세요.</div>
+</div>
+
+<!-- 6. 후기 -->
+<div class="sec">
+  <div class="no">05 · 후기</div>
+  <h2>써 본 분들의<br><em>진짜 후기</em>만 담습니다</h2>
+  <div class="rv">
+    <div class="slot"><div class="av">사진</div><div>체험단 후기 자리 ① · 30~40대 직장인<div>「샤워하며 3분」 2주 사용 사진 후기</div></div></div>
+    <div class="slot"><div class="av">사진</div><div>체험단 후기 자리 ② · 헤드스파를 좋아하는 분<div>샵 헤드스파와 비교한 사용감 후기</div></div></div>
+    <div class="slot"><div class="av">영상</div><div>구매 후기 자리 ③ · 선물 받은 부모님<div>개봉·첫 사용 영상 후기</div></div></div>
+  </div>
+  <p class="ad">※ 대가를 받은 후기에는 「광고」를 표시합니다</p>
+</div>
+
+<!-- 7. 믿음 -->
+<div class="sec bg-ink">
+  <div class="no" style="color:var(--mint)">06 · 믿음</div>
+  <h2>만든 곳이 보이는 기기</h2>
+  <p class="lead">효능을 크게 말하기보다,<br>어디서 어떻게 만들었는지 보여 드립니다.</p>
+  <div class="trust">
+    <div class="tr"><div class="ic">🏭</div><b>국내 개발 · 생산</b><span>기술 개발부터 생산까지 국내에서</span></div>
+    <div class="tr"><div class="ic">📄</div><b>인증 · 시험 성적</b><span>받은 것만, 번호와 기관까지 표기할 자리</span></div>
+    <div class="tr"><div class="ic">🛠</div><b>A/S · 정품 등록</b><span>보증 기간과 문의처를 한눈에</span></div>
+    <div class="tr"><div class="ic">✅</div><b>정직한 표현</b><span>치료·예방 같은 말 대신 사용감으로</span></div>
+  </div>
+</div>
+
+<!-- 8. 구성 · 선물 -->
+<div class="sec bg-mist gift">
+  <div class="no">07 · 구성 · 선물</div>
+  <h2>두피까지 챙기는<br><em>선물</em>로도 좋아요</h2>
+  <p class="lead">늘 머리 묶고 일하는 동생에게, 미용실 갈 시간 없는 부모님께.</p>
+  <div class="ph"><img src="img/d_gift.jpg" alt=""><div class="ex">예시 이미지</div></div>
+  <div class="grid">
+    <div class="slot">구성품 사진 자리<small>입사 후 실제 제품 촬영</small></div>
+    <div class="slot">선물 포장 · 메시지 카드<small>명절 · 기념일 한정 (제안)</small></div>
+  </div>
+  <div class="chips"><span>부모님 선물</span><span>명절 · 연말</span><span>연인 · 친구</span><span>기업 선물</span></div>
+</div>
+
+<!-- 9. 정보 -->
+<div class="info">
+  <h3>상품 정보</h3>
+  <table>
+    <tr><th>제품명</th><td>입사 후 확정</td></tr>
+    <tr><th>제조사 · 제조국</th><td>㈜이테크 · 대한민국 (국내 개발·생산)</td></tr>
+    <tr><th>인증</th><td>받은 인증만 번호와 함께 표기</td></tr>
+    <tr><th>구성 · 사용법</th><td>제품 자료 확인 후 작성</td></tr>
+    <tr><th>A/S</th><td>보증 기간 · 문의처 표기</td></tr>
+    <tr><th>참고</th><td>사용감은 개인마다 다를 수 있습니다. 사용 전 설명서를 꼭 확인해 주세요.</td></tr>
+  </table>
+</div>
+
+<!-- 10. 끝 -->
+<div class="end">
+  <img src="img/d_salon.jpg" alt="">
+  <div class="ex" style="position:absolute;right:20px;top:20px;z-index:3;background:rgba(0,0,0,.5);font-size:14px;padding:6px 12px;border-radius:99px">예시 이미지</div>
+  <div class="t">
+    <h2>오늘 밤 샤워부터,<br>딱 3분</h2>
+    <p>가까운 제휴 살롱에서 먼저 체험해 볼 수도 있어요</p>
+    <div class="logo">ETECH<span>·</span>scalp</div>
+  </div>
+</div>
+<div class="foot">SDJ의 ㈜이테크 뷰티디바이스 마케팅 지원용 상세페이지 시안(가안)입니다. ㈜이테크 공식 자료가 아니며,<br>사진은 Pexels 무료 소스 예시입니다. 제품명·기능·구성·문구는 입사 후 제품 정보와 인증 범위를 확인해 확정합니다.</div>
+</div>
+</body>
+</html>
