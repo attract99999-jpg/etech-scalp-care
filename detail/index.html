@@ -91,6 +91,24 @@ h2 em{font-style:normal;color:var(--teal)}
 .end h2{color:#fff;font-size:58px}
 .end p{font-size:24px;margin-top:18px;color:#d7ece9}
 .end .logo{margin-top:40px;font-size:30px;font-weight:800;letter-spacing:.08em}.end .logo span{color:var(--mint)}
+.gif{position:relative;width:860px;margin:56px 0 0 -60px}
+.gif img{width:860px;height:600px;object-fit:cover}
+.gif .ex{position:absolute;right:16px;top:16px;background:rgba(20,35,47,.72);color:#fff;font-size:14px;padding:6px 12px;border-radius:99px}
+.gif .cap{position:absolute;left:0;right:0;bottom:0;padding:60px 40px 28px;background:linear-gradient(0deg,rgba(10,30,40,.75),rgba(10,30,40,0));color:#fff;font-size:30px;font-weight:800;text-align:center}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.cards3 div{border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 8px 22px rgba(20,35,47,.08);position:relative}
+.cards3 b{display:block;font-size:20px;padding:14px 10px 4px}.cards3 span{display:block;font-size:16px;color:var(--sub);padding:0 10px 16px}
+.cards3 .n{position:absolute;left:12px;top:12px;width:36px;height:36px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+.stp{margin-top:20px}.stp .tx{padding:30px 10px 10px}
+.stp .k{font-size:19px;font-weight:800;color:var(--teal);letter-spacing:.12em}
+.stp h3{font-size:38px;line-height:1.3;margin:8px 0 10px}.stp p{font-size:22px;color:var(--sub)}
+.rv .slot img{width:110px;height:110px;border-radius:18px;object-fit:cover;flex:none}
+.rv .stars{color:#f5a623;font-size:20px;letter-spacing:2px}
+.msg{border-radius:28px;background:linear-gradient(160deg,#fff 0%,#fbf3ec 100%);border:2px solid #f0e0d2;height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;position:relative}
+.msg .rib{position:absolute;top:0;left:50%;transform:translateX(-50%);width:44px;height:64px;background:#c2273c;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.msg .to{font-size:17px;color:#a0705a;font-weight:700;margin-top:24px}
+.msg .body{font-size:25px;font-weight:800;line-height:1.45;margin:12px 0;color:#5a3424}
+.msg .from{font-size:16px;color:#a0705a}
 .foot{background:var(--ink);color:#9fb0bd;font-size:16px;padding:34px 60px;text-align:center;line-height:1.7}
 </style>
 </head>
@@ -133,7 +151,7 @@ h2 em{font-style:normal;color:var(--teal)}
     <div class="on"><b>두피 케어</b><strong>3분</strong></div><span class="ar">+</span>
     <div><b>헹굼</b><strong>1분</strong></div>
   </div>
-  <div class="ph"><img src="img/d_shower.jpg" alt=""><div class="ex">예시 이미지</div></div>
+  <div class="gif"><img src="gif/g_scene.gif" alt=""><div class="ex">예시 영상</div><div class=cap>샴푸 거품 그대로, 두피에 대고 3분</div></div>
 </div>
 
 <!-- 4. 원리 -->
@@ -141,34 +159,37 @@ h2 em{font-style:normal;color:var(--teal)}
   <div class="no">03 · 원리</div>
   <h2>이테크가 직접 개발한<br><em>수소 기술</em>을 두피 케어에</h2>
   <p class="lead">어떻게 작동하는지 어려운 말 없이,<br>그림 세 장으로 보여 드립니다.</p>
-  <div class="three">
-    <div class="slot">① 그림 자리<small>기기 구조</small></div>
-    <div class="slot">② 그림 자리<small>작동 방식</small></div>
-    <div class="slot">③ 그림 자리<small>두피에 닿는 장면</small></div>
+  <div class="gif"><img src="gif/g_device.gif" alt=""><div class="ex">예시 영상</div></div>
+  <div class="cards3">
+    <div><span class="n">1</span><img src="img/p_face.jpg" alt=""><b>두피에 닿는 면</b><span>손끝 대신 고르게</span></div>
+    <div><span class="n">2</span><img src="img/p_shower.jpg" alt=""><b>샤워 중 그대로</b><span>거품 위에 바로</span></div>
+    <div><span class="n">3</span><img src="img/p_fresh.jpg" alt=""><b>3분 뒤 개운함</b><span>사용감은 개인차</span></div>
   </div>
-  <p class="ad">※ 원리 설명은 제품 자료·인증 범위를 받아 확정합니다 (효능 표현은 쓰지 않음)</p>
+  <p class="ad">※ 사진·영상은 예시입니다. 수소 기술 작동 그림은 제품 자료·인증 범위를 받아 넣습니다 (효능 표현은 쓰지 않음)</p>
 </div>
 
 <!-- 5. 사용법 -->
 <div class="sec bg-cream">
   <div class="no">04 · 사용법</div>
   <h2>헤어라인 → 정수리 → 목선<br><em>3단계, 3분이면 충분</em></h2>
-  <div class="step"><div class="ph"><img src="img/d_s1.jpg" alt=""><div class="ex">예시</div></div><div><div class="k">STEP 1 · 1분</div><h3>헤어라인에서<br>정수리 쪽으로</h3><p>이마 라인에 대고 아래에서 위로,<br>천천히 올려 주세요.</p></div></div>
-  <div class="step"><div class="ph"><img src="img/d_s2.jpg" alt=""><div class="ex">예시</div></div><div><div class="k">STEP 2 · 1분</div><h3>정수리는<br>둥글게 꾹꾹</h3><p>가르마를 따라 둥글게.<br>가장 시원한 순간이에요.</p></div></div>
-  <div class="step"><div class="ph"><img src="img/d_s3.jpg" alt=""><div class="ex">예시</div></div><div><div class="k">STEP 3 · 1분</div><h3>귀 뒤 · 목선까지,<br>말릴 땐 두피 먼저</h3><p>귀 주변과 목선까지 내려오면 끝.<br>드라이는 두피부터 말려 주세요.</p></div></div>
+  <div class="stp"><div class="gif"><img src="gif/g_step1.gif" alt=""><div class="ex">예시 영상</div></div><div class="tx"><div class="k">STEP 1 · 1분</div><h3>헤어라인에서 정수리 쪽으로</h3><p>이마 라인에 대고 아래에서 위로, 천천히 올려 주세요.</p></div></div>
+  <div class="stp"><div class="gif"><img src="gif/g_step2.gif" alt=""><div class="ex">예시 영상</div></div><div class="tx"><div class="k">STEP 2 · 1분</div><h3>정수리는 둥글게 꾹꾹</h3><p>가르마를 따라 둥글게. 가장 시원한 순간이에요.</p></div></div>
+  <div class="stp"><div class="gif"><img src="gif/g_step3.gif" alt=""><div class="ex">예시 영상</div></div><div class="tx"><div class="k">STEP 3 · 1분</div><h3>말릴 땐 두피 먼저</h3><p>귀 뒤·목선까지 내려오면 끝. 드라이는 두피부터 말려 주세요.</p></div></div>
   <div class="tip">💡 사용감은 개인마다 다를 수 있어요. 처음엔 가볍게 시작하세요.</div>
 </div>
 
 <!-- 6. 후기 -->
 <div class="sec">
   <div class="no">05 · 후기</div>
-  <h2>써 본 분들의<br><em>진짜 후기</em>만 담습니다</h2>
+  <h2>눈이 저절로 감기는<br><em>3분의 시원함</em></h2>
+  <div class="gif"><img src="gif/g_relax.gif" alt=""><div class="ex">예시 영상</div></div>
+  <h2 style="margin-top:90px">써 본 분들의<br><em>진짜 후기</em>만 담습니다</h2>
   <div class="rv">
-    <div class="slot"><div class="av">사진</div><div>체험단 후기 자리 ① · 30~40대 직장인<div>「샤워하며 3분」 2주 사용 사진 후기</div></div></div>
-    <div class="slot"><div class="av">사진</div><div>체험단 후기 자리 ② · 헤드스파를 좋아하는 분<div>샵 헤드스파와 비교한 사용감 후기</div></div></div>
-    <div class="slot"><div class="av">영상</div><div>구매 후기 자리 ③ · 선물 받은 부모님<div>개봉·첫 사용 영상 후기</div></div></div>
+    <div class="slot"><img src="img/r1.jpg" alt=""><div><div class="stars">★★★★★ <small style="font-size:14px;color:#9aa3b2;letter-spacing:0">별점 자리</small></div>체험단 후기 자리 ① · 30~40대 직장인<div>「샤워하며 3분」 2주 사용 사진 후기</div></div></div>
+    <div class="slot"><img src="img/r2.jpg" alt=""><div><div class="stars">★★★★★ <small style="font-size:14px;color:#9aa3b2;letter-spacing:0">별점 자리</small></div>체험단 후기 자리 ② · 헤드스파를 좋아하는 분<div>샵 헤드스파와 비교한 사용감 후기</div></div></div>
+    <div class="slot"><img src="img/r3.jpg" alt=""><div><div class="stars">★★★★★ <small style="font-size:14px;color:#9aa3b2;letter-spacing:0">별점 자리</small></div>구매 후기 자리 ③ · 선물 받은 부모님<div>개봉·첫 사용 영상 후기</div></div></div>
   </div>
-  <p class="ad">※ 대가를 받은 후기에는 「광고」를 표시합니다</p>
+  <p class="ad">※ 사진은 예시이며, 후기 내용은 실제 체험단·구매 후기로만 채웁니다. 대가를 받은 후기에는 「광고」를 표시합니다</p>
 </div>
 
 <!-- 7. 믿음 -->
@@ -191,8 +212,8 @@ h2 em{font-style:normal;color:var(--teal)}
   <p class="lead">늘 머리 묶고 일하는 동생에게, 미용실 갈 시간 없는 부모님께.</p>
   <div class="ph"><img src="img/d_gift.jpg" alt=""><div class="ex">예시 이미지</div></div>
   <div class="grid">
-    <div class="slot">구성품 사진 자리<small>입사 후 실제 제품 촬영</small></div>
-    <div class="slot">선물 포장 · 메시지 카드<small>명절 · 기념일 한정 (제안)</small></div>
+    <div class="ph" style="margin-top:0;height:300px"><img src="img/p_device.jpg" alt="" style="height:300px;object-fit:cover"><div class="ex">예시 · 실제 구성품은 입사 후 촬영</div></div>
+    <div class="msg"><div class="rib"></div><div class="to">To. 늘 바쁜 우리 엄마</div><div class="body">오늘 밤엔<br>두피도 쉬어 가세요</div><div class="from">메시지 카드 · 선물 포장 (제안)</div></div>
   </div>
   <div class="chips"><span>부모님 선물</span><span>명절 · 연말</span><span>연인 · 친구</span><span>기업 선물</span></div>
 </div>
